@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/cape-cod-portfolio/static/css/main.c1792910.css",
+    "main.js": "/cape-cod-portfolio/static/js/main.638240e5.js",
+    "index.html": "/cape-cod-portfolio/index.html",
+    "main.c1792910.css.map": "/cape-cod-portfolio/static/css/main.c1792910.css.map",
+    "main.638240e5.js.map": "/cape-cod-portfolio/static/js/main.638240e5.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c1792910.css",
+    "static/js/main.638240e5.js"
+  ]
+}
