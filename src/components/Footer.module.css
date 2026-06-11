@@ -1,0 +1,30 @@
+/* src/components/Footer.module.css */
+
+.footer {
+  background-color: var(--color-dark-navy);
+  color: var(--color-off-white);
+  padding: var(--padding-sm) var(--padding-md);
+  text-align: center;
+  box-shadow: var(--shadow-light);
+  margin-top: var(--padding-md);
+}
+
+.footer p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.socialLinks {
+  margin-top: var(--spacing-unit);
+}
+
+.socialLinks a {
+  color: var(--color-off-white);
+  margin: 0 var(--spacing-unit);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.socialLinks a:hover {
+  color: var(--color-primary-blue);
+}

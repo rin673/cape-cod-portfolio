@@ -1,0 +1,39 @@
+/* src/App.module.css */
+
+:root {
+  /* Cape Cod Disney Color Palette */
+  --color-primary-blue: #6fa8dc; /* Muted Sky Blue */
+  --color-secondary-blue: #a2c4e0; /* Lighter Ocean Blue */
+  --color-white: #ffffff;
+  --color-off-white: #f8f8f8;
+  --color-sand: #e0d8c3; /* Sandy Beige */
+  --color-dark-navy: #2c3e50; /* Dark Navy for accents */
+  --color-muted-red: #c0392b; /* Muted Red for accents */
+
+  /* Typography */
+  --font-serif: "Georgia", serif;
+  --font-sans-serif: "Helvetica Neue", Arial, sans-serif;
+
+  /* Spacing */
+  --spacing-unit: 8px;
+  --padding-sm: calc(var(--spacing-unit) * 2); /* 16px */
+  --padding-md: calc(var(--spacing-unit) * 4); /* 32px */
+  --padding-lg: calc(var(--spacing-unit) * 8); /* 64px */
+
+  /* Box Shadows */
+  --shadow-light: 0 2px 4px rgba(0, 0, 0, 0.1);
+  --shadow-medium: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.appContainer {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: var(--font-sans-serif);
+  color: var(--color-dark-navy);
+  background-color: var(--color-off-white);
+}
+
+.mainContent {
+  flex-grow: 1;
+}

@@ -1,0 +1,145 @@
+/* src/pages/Home.module.css */
+
+.homeSection {
+  padding: var(--padding-lg) var(--padding-md);
+  margin-bottom: var(--padding-md);
+  background-color: var(--color-white);
+  border-radius: 8px;
+  box-shadow: var(--shadow-medium);
+  text-align: center;
+}
+
+.homeSection h2 {
+  font-family: var(--font-serif);
+  color: var(--color-primary-blue);
+  font-size: 2.5rem;
+  margin-bottom: var(--padding-sm);
+}
+
+.homeSection p {
+  font-family: var(--font-sans-serif);
+  color: var(--color-dark-navy);
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Hero Section Specific */
+.hero {
+  background-color: var(--color-secondary-blue);
+  color: var(--color-white);
+  padding: var(--padding-lg);
+  text-align: center;
+  border-radius: 0; /* No rounded corners for hero */
+  box-shadow: none;
+  margin-bottom: 0;
+}
+
+.hero h1 {
+  font-family: var(--font-serif);
+  font-size: 3.5rem;
+  margin-bottom: var(--padding-sm);
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.hero p {
+  font-size: 1.2rem;
+  max-width: 900px;
+  margin: 0 auto var(--padding-md) auto;
+}
+
+.heroButton {
+  background-color: var(--color-muted-red);
+  color: var(--color-white);
+  padding: var(--spacing-unit) var(--padding-sm);
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.heroButton:hover {
+  background-color: #a02c20; /* Darker red */
+}
+
+/* Projects Section Specific */
+.projectsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--padding-sm);
+  margin-top: var(--padding-md);
+}
+
+.projectCard {
+  background-color: var(--color-off-white);
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: var(--padding-sm);
+  text-align: left;
+  box-shadow: var(--shadow-light);
+  transition: transform 0.2s ease-in-out;
+}
+
+.projectCard:hover {
+  transform: translateY(-5px);
+}
+
+.projectCard h3 {
+  font-family: var(--font-serif);
+  color: var(--color-dark-navy);
+  margin-top: 0;
+}
+
+.projectCard p {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.projectCard a {
+  color: var(--color-primary-blue);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.projectCard a:hover {
+  text-decoration: underline;
+}
+
+/* Contact Section Specific */
+.contactForm {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-unit);
+  max-width: 600px;
+  margin: var(--padding-md) auto 0 auto;
+  text-align: left;
+}
+
+.contactForm label {
+  font-weight: bold;
+  color: var(--color-dark-navy);
+}
+
+.contactForm input,
+.contactForm textarea {
+  padding: var(--spacing-unit);
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-family: var(--font-sans-serif);
+  font-size: 1rem;
+}
+
+.contactForm button {
+  background-color: var(--color-primary-blue);
+  color: var(--color-white);
+  padding: var(--spacing-unit) var(--padding-sm);
+  border: none;
+  border-radius: 5px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.contactForm button:hover {
+  background-color: #5a8acb; /* Darker blue */
+}
